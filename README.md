@@ -1,17 +1,18 @@
-# kiem_tra_giua_ky
+# Thành viên
+Hồ Thanh Lợi - 2224802010842
 
-A new Flutter project.
+Nguyễn Dương Quốc - 2224802010878
 
-## Getting Started
+Nguyễn Quang Hưng - 2224802010188
 
-This project is a starting point for a Flutter application.
+## Link Video Demo
+- [Xem video demo tại đây](https://drive.google.com/drive/folders/1gNeo0ZPhSFUXaeMpJmfIsFlpMA4Kq1ix?usp=sharing)
 
-A few resources to get you started if this is your first Flutter project:
+## Setup firebase:
+<img width="975" height="480" alt="image" src="https://github.com/user-attachments/assets/1fc5f1c1-7753-4512-849c-71f94114286f" />
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<img width="975" height="496" alt="image" src="https://github.com/user-attachments/assets/2ede17f4-0c90-43d1-8f95-52a0b755f97b" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="975" height="495" alt="image" src="https://github.com/user-attachments/assets/06878931-a8be-40a7-982a-d6f090277e16" />
+
+<img width="975" height="496" alt="image" src="https://github.com/user-attachments/assets/881652ef-f227-4867-9ff3-d27e3b3f0384" />
